@@ -55,9 +55,3 @@ def update(frame): # animation
 ani = animation.FuncAnimation(fig=fig, func=update, frames=60, interval=10)
 plt.show()
 
-for n in pi_approx_func(n, 1):
-    if n >= high_pi:
-        print(n)
-    else:
-        pass
-
